@@ -29,7 +29,7 @@ ML-модель как веб-сервис в облаке: данные леж�
 |---|---|---|
 | `db` | `postgres:17` | таблица `aapl_features`, данные в томе `pgdata`; `db/init.sql` и `data.csv` загружаются при первом запуске |
 | `airflow` | `apache/airflow:3.3.2` + scikit-learn | DAG `train_model` переобучает модель каждый день |
-| `service` | `oathnv/volatility-service:v1.0` | API: `/health`, `/predict`, документация `/docs` |
+| `service` | `almazbissembaiuly/volatility-service:v1.0` | API: `/health`, `/predict`, документация `/docs` |
 | `models-init` | `busybox` | разовая выдача прав Airflow на запись в том `models` |
 
 **DAG `train_model`** (`@daily`, `catchup=False`, `retries=1`):
@@ -112,7 +112,7 @@ uv run --group dev pytest -q
 
 **Публичный адрес:** `http://<IP>:8000/docs` _(заполнить после развёртывания)_
 
-**Образ в Docker Hub:** https://hub.docker.com/r/oathnv/volatility-service _(тег `v1.0`)_
+**Образ в Docker Hub:** https://hub.docker.com/r/almazbissembaiuly/volatility-service _(тег `v1.0`)_
 
 ## Настройки
 
