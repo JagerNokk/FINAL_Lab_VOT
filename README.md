@@ -110,9 +110,8 @@ uv run --group dev pytest -q
 3. Выполните команды из раздела «Запуск», на Linux в `.env` укажите `AIRFLOW_UID=$(id -u)`.
 4. Проверка: `curl http://<IP>:8000/health`.
 
-**Публичный адрес:** `http://<IP>:8000/docs` _(заполнить после развёртывания)_
-
-**Образ в Docker Hub:** https://hub.docker.com/r/almazbissembaiuly/volatility-service _(тег `v1.0`)_
+**Публичный адрес:** http://185.135.173.28:8000/docs
+**Образ в Docker Hub:** https://hub.docker.com/r/almazbissembaiuly/volatility-service (тег `v1.0`)
 
 ## Настройки
 
